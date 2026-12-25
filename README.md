@@ -1,5 +1,7 @@
 # A lower bound for the excess in the centered Poisson binomial comparison
 
+Zenodo: [doi:10.5281/zenodo.24365832](https://doi.org/10.5281/zenodo.24365832) (all versions).
+
 Yitzchak Shmalo, 19 November 2026.
 
 Let X and Y be sums of n independent Bernoulli variables with parameters p_i >= q_i, and let g be the mean of the gaps p_i - q_i. Aryeh Kontorovich conjectured on MathOverflow (question 477402) that, for even n, the Kolmogorov distance between X and Y is at least b_n(g), the distance between Bin(n, (1+g)/2) and Bin(n, (1-g)/2). C. D. Long proved this for every pair, with its equality cases (github.com/long-mathematics/poisson-binomial-comparison). The paper bounds from below the excess of the distance over b_n(g) for centered pairs, where sum_i (p_i + q_i) = n, in two cases:
