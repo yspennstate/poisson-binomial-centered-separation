@@ -11,7 +11,7 @@ Let X and Y be sums of n independent Bernoulli variables with parameters p_i >= 
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `CREDITS.md`: which statements are known and which are new, and whose work they rest on.
 - `code/certificate_checks.py`: verifies in exact rational arithmetic the polynomial identities of Section 3 (the four-summand averages and differences, the coordinates of Q, the affine form of L, the regrouping, the gap identity and the vertex expansion in Lemma 3.1). Output: `code/certificate_checks.json`.
 - `code/general_uniform.py`: checks the identities of Section 2 (the average, the jumps, the exact excess, the variance identity) by exact convolution on 1,335 rational parameter vectors with n <= 20, and the bound of Theorem 1.1 on the 1,280 of them with n >= 4. Output: `code/uniform_checks.json`.
